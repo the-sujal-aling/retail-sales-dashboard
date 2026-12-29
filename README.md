@@ -21,13 +21,13 @@ Power BI, DAX, Google Sheets
 ## Screenshots
 
 ### Sales Overview
-![Sales Overview](documents/Page1.png)
+![Sales Overview](Page%201.png)
 
 ### Sales Analysis
-![Sales Analysis](documents/Page2.png)
+![Sales Analysis](Page%202.png)
 
 ### Product Analysis
-![Product Analysis](documents/Page3.png)
+![Product Analysis](Page%203.png)
 
 ### Region and Customer Analysis
-![Region Analysis](documents/Page4.png)
+![Region Analysis](Page%204.png)
