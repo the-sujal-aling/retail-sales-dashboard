@@ -19,9 +19,15 @@ The data is synthetic and was created for practice.
 Power BI, DAX, Google Sheets
 
 ## Screenshots
-![Sales Overview](retail-sales-dashboard/documents/Page1.png)
-![Sales Analysis](retail-sales-dashboard/documents/Page2.png)
-![Product Analysis](retail-sales-dashboard/documents/Page3.png)
-![Region Analysis](retail-sales-dashboard/documents/Page4.png)
+
+### Sales Overview
+![Sales Overview](documents/Page1.png)
+
+### Sales Analysis
+![Sales Analysis](documents/Page2.png)
+
+### Product Analysis
+![Product Analysis](documents/Page3.png)
+
 ### Region and Customer Analysis
 ![Region Analysis](documents/Page4.png)
